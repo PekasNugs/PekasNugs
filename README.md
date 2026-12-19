@@ -31,3 +31,8 @@ Me interesa construir sistemas que funcionen solos sin perder el toque humano: a
 - 🦋 Bluesky: https://bsky.app/profile/pekasnugs.bsky.social
 
 Fuera del trabajo: apasionado por la música, el yoga y el anime.
+
+---
+
+[![Travis Morgan's Dev Card](https://api.daily.dev/devcards/v2/QpX8lX71Fa1dXYnOrYC9e.png?type=wide&r=tfi)](https://app.daily.dev/pekasnugs)
+
