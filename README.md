@@ -34,5 +34,4 @@ Fuera del trabajo: apasionado por la música, el yoga y el anime.
 
 ---
 
-[![Travis Morgan's Dev Card](https://api.daily.dev/devcards/v2/QpX8lX71Fa1dXYnOrYC9e.png?type=wide&r=tfi)](https://app.daily.dev/pekasnugs)
-
+<a href="https://daily.dev/pekasnugs"><img src="https://api.daily.dev/devcards/v2/QpX8lX71Fa1dXynOrYC9e.png?type=wide&r=d5k" width="652" alt="Travis Morgan's Dev Card"/></a>
